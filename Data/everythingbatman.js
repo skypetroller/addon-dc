@@ -83,6 +83,10 @@ module.exports = [
         "Value": "6.5/10"
       },
       {
+        "Source": "Rotten Tomatoes",
+        "Value": "81%"
+      },
+      {
         "Source": "Metacritic",
         "Value": "71/100"
       }
@@ -116,6 +120,10 @@ module.exports = [
       {
         "Source": "Internet Movie Database",
         "Value": "7.5/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "77%"
       },
       {
         "Source": "Metacritic",
@@ -153,6 +161,10 @@ module.exports = [
         "Value": "7.1/10"
       },
       {
+        "Source": "Rotten Tomatoes",
+        "Value": "82%"
+      },
+      {
         "Source": "Metacritic",
         "Value": "68/100"
       }
@@ -182,6 +194,10 @@ module.exports = [
       {
         "Source": "Internet Movie Database",
         "Value": "5.5/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "43%"
       },
       {
         "Source": "Metacritic",
@@ -219,6 +235,10 @@ module.exports = [
         "Value": "3.8/10"
       },
       {
+        "Source": "Rotten Tomatoes",
+        "Value": "12%"
+      },
+      {
         "Source": "Metacritic",
         "Value": "29/100"
       }
@@ -252,6 +272,10 @@ module.exports = [
       {
         "Source": "Internet Movie Database",
         "Value": "8.2/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "85%"
       },
       {
         "Source": "Metacritic",
@@ -289,6 +313,10 @@ module.exports = [
         "Value": "9.1/10"
       },
       {
+        "Source": "Rotten Tomatoes",
+        "Value": "94%"
+      },
+      {
         "Source": "Metacritic",
         "Value": "85/100"
       }
@@ -322,6 +350,10 @@ module.exports = [
       {
         "Source": "Internet Movie Database",
         "Value": "8.4/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "87%"
       },
       {
         "Source": "Metacritic",
@@ -359,6 +391,10 @@ module.exports = [
         "Value": "6.4/10"
       },
       {
+        "Source": "Rotten Tomatoes",
+        "Value": "28%"
+      },
+      {
         "Source": "Metacritic",
         "Value": "44/100"
       }
@@ -392,6 +428,10 @@ module.exports = [
       {
         "Source": "Internet Movie Database",
         "Value": "5.9/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "26%"
       },
       {
         "Source": "Metacritic",
@@ -429,6 +469,10 @@ module.exports = [
         "Value": "6.0/10"
       },
       {
+        "Source": "Rotten Tomatoes",
+        "Value": "39%"
+      },
+      {
         "Source": "Metacritic",
         "Value": "45/100"
       }
@@ -462,6 +506,10 @@ module.exports = [
       {
         "Source": "Internet Movie Database",
         "Value": "7.9/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "71%"
       },
       {
         "Source": "Metacritic",
@@ -499,6 +547,10 @@ module.exports = [
         "Value": "7.8/10"
       },
       {
+        "Source": "Rotten Tomatoes",
+        "Value": "85%"
+      },
+      {
         "Source": "Metacritic",
         "Value": "72/100"
       }
@@ -532,6 +584,10 @@ module.exports = [
       {
         "Source": "Internet Movie Database",
         "Value": "6.6/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "63%"
       },
       {
         "Source": "Metacritic",

@@ -51,6 +51,10 @@ module.exports = [
         "Value": "5.9/10"
       },
       {
+        "Source": "Rotten Tomatoes",
+        "Value": "78%"
+      },
+      {
         "Source": "Metacritic",
         "Value": "61/100"
       }
@@ -118,6 +122,10 @@ module.exports = [
       {
         "Source": "Internet Movie Database",
         "Value": "7.0/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "83%"
       },
       {
         "Source": "Metacritic",
@@ -190,6 +198,10 @@ module.exports = [
         "Value": "5.8/10"
       },
       {
+        "Source": "Rotten Tomatoes",
+        "Value": "52%"
+      },
+      {
         "Source": "Metacritic",
         "Value": "50/100"
       }
@@ -257,11 +269,15 @@ module.exports = [
     "ratings": [
       {
         "Source": "Internet Movie Database",
-        "Value": "7.5/10"
+        "Value": "7.4/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "77%"
       },
       {
         "Source": "Metacritic",
-        "Value": "59/100"
+        "Value": "58/100"
       }
     ],
     "genres": [

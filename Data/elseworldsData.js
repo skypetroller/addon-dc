@@ -14,6 +14,10 @@ module.exports = [
         "Value": "8.3/10"
       },
       {
+        "Source": "Rotten Tomatoes",
+        "Value": "68%"
+      },
+      {
         "Source": "Metacritic",
         "Value": "59/100"
       }
@@ -49,6 +53,10 @@ module.exports = [
       {
         "Source": "Internet Movie Database",
         "Value": "7.8/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "85%"
       },
       {
         "Source": "Metacritic",
@@ -115,6 +123,10 @@ module.exports = [
       {
         "Source": "Internet Movie Database",
         "Value": "5.2/10"
+      },
+      {
+        "Source": "Rotten Tomatoes",
+        "Value": "31%"
       },
       {
         "Source": "Metacritic",
