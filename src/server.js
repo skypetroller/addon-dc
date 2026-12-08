@@ -804,7 +804,7 @@ function resolveCatalogSource(id) {
     return arr;
 }
 
-// Stremio "extra" declarations per catalog: search box + genre dropdown + paging.
+// Stremio "extra" declarations per catalog: genre dropdown + paging.
 // Genre options are derived from the catalog's own items so every filter has hits.
 const catalogExtrasCache = {};
 function getCatalogExtras(id) {
@@ -818,10 +818,11 @@ function getCatalogExtras(id) {
         }));
         genres = [...seen].sort();
     } catch (e) {
-        // Unknown catalog or bad source — declare search/skip only.
+        // Unknown catalog or bad source — declare skip only.
     }
-    const extras = [{ name: 'search' }, { name: 'skip' }];
-    if (genres.length) extras.splice(1, 0, { name: 'genre', options: genres });
+    const extras = [];
+    if (genres.length) extras.push({ name: 'genre', options: genres });
+    extras.push({ name: 'skip' });
     catalogExtrasCache[id] = extras;
     return extras;
 }

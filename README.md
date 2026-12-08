@@ -14,7 +14,7 @@ A self-hosted fork of [tapframe/addon-dc](https://github.com/tapframe/addon-dc) 
 - **Automatic updates** — GitHub Actions refreshes every catalog twice a week (Mondays and Thursdays), auto-discovers new DC releases via TMDb, and commits them with a version bump.
 - **Curated universes** — James Gunn DCU in story order, Zack Snyder DCEU in story order, Arrowverse, the classic DCAU, the 15-film DCAMU, and Elseworlds (Joker / The Batman / The Penguin).
 - **Coming Soon** — announced titles with a confirmed future release date.
-- **Search, genre filters and paging** — every catalog ships a search box, a genre dropdown and infinite scrolling.
+- **Genre filters and paging** — every catalog ships a genre dropdown and infinite scrolling.
 - **Trailers** — YouTube trailer links are stored with the data and surfaced by Stremio.
 - **New Releases** — everything added to the library in the last 120 days, animations included.
 - **RPDB support (optional)** — show ratings on posters by adding your [RatingPosterDB](https://ratingposterdb.com) API key on the configure page.
@@ -155,7 +155,7 @@ The commit message lists the new titles. Successful runs close any open "Data up
 | `/v2/manifest.json` | Full addon manifest (all catalogs); recommended install URL |
 | `/manifest.json` | Alias of the full manifest, kept for existing installs |
 | `/catalog/<ids>/manifest.json` | Manifest limited to selected catalogs |
-| `/catalog/<type>/<id>.json` | Catalog data (also accepts `/search=x&genre=y&skip=100` extras) |
+| `/catalog/<type>/<id>.json` | Catalog data (also accepts `/genre=y&skip=100` extras) |
 | `/rpdb/<key>/manifest.json` | Manifest with RPDB posters |
 | `/configure` | Configuration page |
 | `/api/catalogs` | Catalog list with live item counts |
@@ -173,4 +173,4 @@ MIT — see [LICENSE](LICENSE).
 
 - **joaogonp** — creator of the original Marvel addon this project descends from.
 - **tapframe** — author of the DC fork this repository is based on.
-- This fork adds automated updates, the curated universes, search and genre filters, Coming Soon, trailers, freshness reporting and the data-quality guard.
+- This fork adds automated updates, the curated universes, genre filters, Coming Soon, trailers, freshness reporting and the data-quality guard.

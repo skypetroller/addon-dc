@@ -2,7 +2,7 @@
   "id": "com.skypetroller.dcuniverse.v2",
   "name": "DC Universe",
   "description": "Explore the DC Universe by release date, movies, series, and animations!",
-  "version": "1.4.13",
+  "version": "1.4.14",
   "logo": "https://github.com/tapframe/addon-dc/blob/main/assets/icon.png?raw=true",
   "background": "https://github.com/tapframe/addon-dc/blob/main/assets/background.jpg?raw=true",
   "catalogs": [
@@ -11,9 +11,6 @@
       "id": "dc-upcoming",
       "name": "Coming Soon",
       "extra": [
-        {
-          "name": "search"
-        },
         {
           "name": "genre",
           "options": [
@@ -38,9 +35,6 @@
       "id": "dc-new",
       "name": "New Releases",
       "extra": [
-        {
-          "name": "search"
-        },
         {
           "name": "genre",
           "options": [
@@ -75,9 +69,6 @@
       "name": "James Gunn Chronological",
       "extra": [
         {
-          "name": "search"
-        },
-        {
           "name": "genre",
           "options": [
             "Action",
@@ -104,9 +95,6 @@
       "name": "Zack Snyder Chronological",
       "extra": [
         {
-          "name": "search"
-        },
-        {
           "name": "genre",
           "options": [
             "Action",
@@ -131,9 +119,6 @@
       "name": "DC Elseworlds",
       "extra": [
         {
-          "name": "search"
-        },
-        {
           "name": "genre",
           "options": [
             "Animation",
@@ -154,9 +139,6 @@
       "name": "Arrowverse",
       "extra": [
         {
-          "name": "search"
-        },
-        {
           "name": "genre",
           "options": [
             "Action & Adventure",
@@ -175,9 +157,6 @@
       "id": "dc-dcau",
       "name": "DC Animated Universe",
       "extra": [
-        {
-          "name": "search"
-        },
         {
           "name": "genre",
           "options": [
@@ -205,9 +184,6 @@
       "name": "DC Animated Movie Universe",
       "extra": [
         {
-          "name": "search"
-        },
-        {
           "name": "genre",
           "options": [
             "Action",
@@ -233,9 +209,6 @@
       "id": "dc-release",
       "name": "Release Order",
       "extra": [
-        {
-          "name": "search"
-        },
         {
           "name": "genre",
           "options": [
@@ -266,9 +239,6 @@
       "name": "Movies",
       "extra": [
         {
-          "name": "search"
-        },
-        {
           "name": "genre",
           "options": [
             "Action",
@@ -295,9 +265,6 @@
       "name": "DCEU Movies",
       "extra": [
         {
-          "name": "search"
-        },
-        {
           "name": "genre",
           "options": [
             "Action",
@@ -318,9 +285,6 @@
       "id": "dc-series",
       "name": "Series",
       "extra": [
-        {
-          "name": "search"
-        },
         {
           "name": "genre",
           "options": [
@@ -344,9 +308,6 @@
       "name": "DC Modern Series",
       "extra": [
         {
-          "name": "search"
-        },
-        {
           "name": "genre",
           "options": [
             "Action & Adventure",
@@ -367,9 +328,6 @@
       "id": "dc-animations",
       "name": "Animations",
       "extra": [
-        {
-          "name": "search"
-        },
         {
           "name": "genre",
           "options": [
@@ -403,9 +361,6 @@
       "name": "Batman Animations",
       "extra": [
         {
-          "name": "search"
-        },
-        {
           "name": "genre",
           "options": [
             "Action",
@@ -436,9 +391,6 @@
       "id": "dc-superman-animations",
       "name": "Superman Animations",
       "extra": [
-        {
-          "name": "search"
-        },
         {
           "name": "genre",
           "options": [
@@ -471,9 +423,6 @@
       "name": "Batman Collection",
       "extra": [
         {
-          "name": "search"
-        },
-        {
           "name": "genre",
           "options": [
             "Action",
@@ -497,9 +446,6 @@
       "id": "dc-superman",
       "name": "Superman Collection",
       "extra": [
-        {
-          "name": "search"
-        },
         {
           "name": "genre",
           "options": [
