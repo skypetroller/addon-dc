@@ -4845,6 +4845,34 @@ module.exports = [
     "trailer": "i8WDv3J7das"
   },
   {
+    "tmdbId": 1389764,
+    "title": "Batman: Knightfall Part 3: KnightsEnd",
+    "type": "movie",
+    "imdbId": "tt38807533",
+    "id": "dc_tt38807533",
+    "releaseYear": "2027",
+    "poster": "https://image.tmdb.org/t/p/w500/6aXc0s6ouQ4DmTCaEKelWloKWHU.jpg",
+    "overview": "The third entry of the upcoming multi-part animated film adaptation of Batman: Knightfall.",
+    "ratings": [],
+    "genres": [
+      {
+        "id": 16,
+        "name": "Animation"
+      },
+      {
+        "id": 28,
+        "name": "Action"
+      },
+      {
+        "id": 12,
+        "name": "Adventure"
+      }
+    ],
+    "addedAt": "2026-12-09",
+    "discovered": true,
+    "trailer": "9NApbwwm4aU"
+  },
+  {
     "tmdbId": 1389765,
     "title": "Batman: Knightfall Part 2: Knightquest",
     "type": "movie",
