@@ -604,7 +604,7 @@ app.get('/api/catalogs', (req, res) => {
             id: 'dc-new', 
             name: 'New Releases', 
             category: 'Timeline',
-            description: 'DC titles added in the last 120 days',
+            description: 'DC movies released in the last 120 days',
             icon: 'star'
         },
         { 
@@ -752,20 +752,19 @@ const CATALOG_SOURCES = {
     // Dynamic catalogs
     'dc-new': () => {
         const cutoff = Date.now() - 120 * 24 * 60 * 60 * 1000;
+        const today = new Date().toISOString().split('T')[0];
         const seen = new Set();
         return [...releaseData, ...animationsData]
-            .filter(item => item.addedAt && new Date(item.addedAt).getTime() >= cutoff)
+            .filter(item => item.type === 'movie')
+            // Only titles that have actually released within the last 120 days.
+            .filter(item => item.releaseDate && item.releaseDate <= today)
+            .filter(item => new Date(item.releaseDate).getTime() >= cutoff)
             .filter(item => {
                 if (seen.has(item.id)) return false;
                 seen.add(item.id);
                 return true;
             })
-            .sort((a, b) => {
-                const byAdded = new Date(b.addedAt) - new Date(a.addedAt);
-                if (byAdded !== 0) return byAdded;
-                // Same added date (baseline backfill) — newest release year first.
-                return (parseInt(b.releaseYear, 10) || 0) - (parseInt(a.releaseYear, 10) || 0);
-            });
+            .sort((a, b) => b.releaseDate.localeCompare(a.releaseDate) || String(a.title).localeCompare(String(b.title)));
     },
     // Announced titles with a confirmed future date — feeds "Coming Soon".
     'dc-upcoming': () => {

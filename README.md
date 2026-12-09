@@ -16,7 +16,7 @@ A self-hosted fork of [tapframe/addon-dc](https://github.com/tapframe/addon-dc) 
 - **Coming Soon** — announced titles with a confirmed future release date.
 - **Genre filters and paging** — every catalog ships a genre dropdown and infinite scrolling.
 - **Trailers** — YouTube trailer links are stored with the data and surfaced by Stremio.
-- **New Releases** — everything added to the library in the last 120 days, animations included.
+- **New Releases** — DC movies that have released in the last 120 days, animations included.
 - **RPDB support (optional)** — show ratings on posters by adding your [RatingPosterDB](https://ratingposterdb.com) API key on the configure page.
 - **Data quality guard** — CI refuses to commit degraded data (counting drops, missing posters, overviews or ratings after a quota hiccup), and failures open a GitHub issue automatically.
 - **Freshness visible** — the configure page footer shows the last data refresh, `/health` reports it as JSON, and a shared keep-awake workflow keeps both DC and Marvel warm during a 12-hour daily window.
@@ -28,7 +28,7 @@ A self-hosted fork of [tapframe/addon-dc](https://github.com/tapframe/addon-dc) 
 | Catalog | ID | Contents |
 | --- | --- | --- |
 | Coming Soon | `dc-upcoming` | Announced titles with a confirmed future date |
-| New Releases | `dc-new` | DC titles added in the last 120 days |
+| New Releases | `dc-new` | DC movies released in the last 120 days |
 | James Gunn Chronological | `dcu-gunn-chronological` | DCU movies and shows in story order |
 | Zack Snyder Chronological | `dc-chronological` | Snyder-era DCEU in story order |
 | DC Elseworlds | `dc-elseworlds` | Joker, The Batman, The Penguin and more |
