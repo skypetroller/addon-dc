@@ -232,7 +232,7 @@ module.exports = [
     "id": "dc_tt26545992",
     "releaseYear": "2026",
     "releaseDate": "2026-08-16",
-    "poster": "https://image.tmdb.org/t/p/w500/rb94rKVIzLyfWufIN7WqLvadBDH.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/23JHczmoLS41U760uaBNKZ3mLst.jpg",
     "ratings": [
       {
         "Source": "Internet Movie Database",
@@ -306,7 +306,7 @@ module.exports = [
     "id": "dc_tt37833661",
     "releaseYear": "2027",
     "releaseDate": "2027-07-07",
-    "poster": "https://image.tmdb.org/t/p/w500/tYLgfKk3cEk7LskgxWyW37Nty01.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/YUy9hmpzUbXABAvag8zR9y5dSL.jpg",
     "ratings": [],
     "genres": [
       {

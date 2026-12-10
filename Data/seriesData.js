@@ -197,7 +197,7 @@ module.exports = [
     "id": "dc_tt0098919",
     "releaseYear": "1990",
     "releaseDate": "1990-07-27",
-    "poster": "https://image.tmdb.org/t/p/w500/8Wtr63bGIp0kog5MVb27wky7d3q.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/nmN2QTdgHQuOHbqKutscvflttdL.jpg",
     "ratings": [
       {
         "Source": "Internet Movie Database",
@@ -1102,7 +1102,7 @@ module.exports = [
     "id": "dc_tt26545992",
     "releaseYear": "2026",
     "releaseDate": "2026-08-16",
-    "poster": "https://image.tmdb.org/t/p/w500/rb94rKVIzLyfWufIN7WqLvadBDH.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/23JHczmoLS41U760uaBNKZ3mLst.jpg",
     "ratings": [
       {
         "Source": "Internet Movie Database",

@@ -544,7 +544,7 @@ module.exports = [
     "imdbId": "tt26545992",
     "id": "dc_tt26545992",
     "releaseYear": "2026",
-    "poster": "https://image.tmdb.org/t/p/w500/rb94rKVIzLyfWufIN7WqLvadBDH.jpg",
+    "poster": "https://image.tmdb.org/t/p/w500/23JHczmoLS41U760uaBNKZ3mLst.jpg",
     "ratings": [
       {
         "Source": "Internet Movie Database",
