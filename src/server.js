@@ -363,7 +363,12 @@ function getAllCatalogs() {
         {
             type: "DC",
             id: "dc-upcoming",
-            name: "Coming Soon"
+            name: "Coming Soon (Movies)"
+        },
+        {
+            type: "DC",
+            id: "dc-upcoming-series",
+            name: "Coming Soon (Series)"
         },
         {
             type: "DC",
@@ -600,9 +605,16 @@ app.get('/api/catalogs', (req, res) => {
     const catalogInfo = [
         { 
             id: 'dc-upcoming', 
-            name: 'Coming Soon', 
+            name: 'Coming Soon (Movies)', 
             category: 'Timeline',
-            description: 'Announced DC titles with a confirmed future release date',
+            description: 'Announced DC movies with a future release date or year',
+            icon: 'clock'
+        },
+        { 
+            id: 'dc-upcoming-series', 
+            name: 'Coming Soon (Series)', 
+            category: 'Timeline',
+            description: 'Announced DC series with a future release date or year',
             icon: 'clock'
         },
         { 
@@ -763,6 +775,29 @@ function recentlyReleased(type) {
         .sort((a, b) => b.releaseDate.localeCompare(a.releaseDate) || String(a.title).localeCompare(String(b.title)));
 }
 
+function comingSoon(type) {
+    const today = new Date().toISOString().split('T')[0];
+    const currentYear = new Date().getFullYear();
+    const seen = new Set();
+    return [...releaseData, ...animationsData, ...seriesData]
+        .filter(item => item.type === type)
+        .filter((item) => {
+            // Prefer the full release date; fall back to a future year.
+            if (item.releaseDate) return item.releaseDate > today;
+            return (parseInt(item.releaseYear, 10) || 0) > currentYear;
+        })
+        .filter((item) => {
+            if (seen.has(item.id)) return false;
+            seen.add(item.id);
+            return true;
+        })
+        .sort((a, b) => {
+            const da = a.releaseDate || `${a.releaseYear}-12-31`;
+            const db = b.releaseDate || `${b.releaseYear}-12-31`;
+            return da.localeCompare(db) || String(a.title).localeCompare(String(b.title));
+        });
+}
+
 // Registry of every catalog source, keyed by catalog ID.
 // Add new catalogs here — all three endpoints pick them up automatically.
 const CATALOG_SOURCES = {
@@ -781,28 +816,9 @@ const CATALOG_SOURCES = {
     // Dynamic catalogs
     'dc-new': () => recentlyReleased('movie'),
     'dc-new-series': () => recentlyReleased('series'),
-    // Announced titles with a confirmed future date — feeds "Coming Soon".
-    'dc-upcoming': () => {
-        const today = new Date().toISOString().split('T')[0];
-        const currentYear = new Date().getFullYear();
-        const seen = new Set();
-        return [...releaseData, ...animationsData]
-            .filter((item) => {
-                // Prefer the full release date; fall back to a future year.
-                if (item.releaseDate) return item.releaseDate > today;
-                return (parseInt(item.releaseYear, 10) || 0) > currentYear;
-            })
-            .filter((item) => {
-                if (seen.has(item.id)) return false;
-                seen.add(item.id);
-                return true;
-            })
-            .sort((a, b) => {
-                const da = a.releaseDate || `${a.releaseYear}-12-31`;
-                const db = b.releaseDate || `${b.releaseYear}-12-31`;
-                return da.localeCompare(db) || String(a.title).localeCompare(String(b.title));
-            });
-    },
+    // Announced titles with a future date or year — feed the Coming Soon rows.
+    'dc-upcoming': () => comingSoon('movie'),
+    'dc-upcoming-series': () => comingSoon('series'),
     'dc-elseworlds': () => require('../Data/elseworldsData'),
     'dc-arrowverse': () => require('../Data/arrowverseData'),
     'dc-dcau': () => require('../Data/dcauData'),

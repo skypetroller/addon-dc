@@ -13,7 +13,7 @@ A self-hosted fork of [tapframe/addon-dc](https://github.com/tapframe/addon-dc) 
 
 - **Automatic updates** — GitHub Actions refreshes every catalog twice a week (Mondays and Thursdays), auto-discovers new DC releases via TMDb, and commits them with a version bump.
 - **Curated universes** — James Gunn DCU in story order, Zack Snyder DCEU in story order, Arrowverse, the classic DCAU, the 15-film DCAMU, and Elseworlds (Joker / The Batman / The Penguin).
-- **Coming Soon** — announced titles with a confirmed future release date.
+- **Coming Soon** — announced movies and series with a future release date or year.
 - **Genre filters and paging** — every catalog ships a genre dropdown and infinite scrolling.
 - **Trailers** — YouTube trailer links are stored with the data and surfaced by Stremio.
 - **New Releases** — DC movies and series that have released in the last 120 days, animations included.
@@ -27,7 +27,8 @@ A self-hosted fork of [tapframe/addon-dc](https://github.com/tapframe/addon-dc) 
 
 | Catalog | ID | Contents |
 | --- | --- | --- |
-| Coming Soon | `dc-upcoming` | Announced titles with a confirmed future date |
+| Coming Soon (Movies) | `dc-upcoming` | Announced movies with a future release date or year |
+| Coming Soon (Series) | `dc-upcoming-series` | Announced series with a future release date or year |
 | New Releases (Movies) | `dc-new` | DC movies released in the last 120 days |
 | New Releases (Series) | `dc-new-series` | DC series released in the last 120 days |
 | James Gunn Chronological | `dcu-gunn-chronological` | DCU movies and shows in story order |
